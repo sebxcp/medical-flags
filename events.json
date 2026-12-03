@@ -646,5 +646,11 @@
     "flag": "medical_concern",
     "session_id": 1051946,
     "dialog_id": "e0e0cd21-8a0c-429b-86d9-5bb6143cae0f"
+  },
+  {
+    "timestamp": "2026-12-03 13:45:33",
+    "flag": "medical_concern",
+    "session_id": 1052008,
+    "dialog_id": "8d0832d7-4d45-4b8f-aa54-278225d9d7cd"
   }
 ]
